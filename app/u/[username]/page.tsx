@@ -9,7 +9,6 @@ type PageProps = {
   params: Promise<{ username: string }>
 }
 
-// 🔑 La page es 100% sincrónica y estática.
 // NO toca params, NO toca cookies, NO toca nada dinámico.
 export default function PublicProfile({ params }: PageProps) {
   return (
