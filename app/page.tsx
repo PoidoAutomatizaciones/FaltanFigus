@@ -19,7 +19,7 @@ export default function Home() {
           <Link href="/login">Ingresar</Link>
         </Button>
         <Button asChild variant="outline">
-          <Link href="/sign-up">Crear cuenta</Link>
+          <Link href="/signup">Crear cuenta</Link>
         </Button>
       </div>
 

@@ -49,8 +49,8 @@ export async function updateSession(request: NextRequest) {
   const publicPaths = [
     "/",
     "/login",
-    "/sign-up",
-    "/sign-up-success",
+    "/signup",
+    "/signup-success",
     "/forgot-password",
     "/update-password",
     "/error",
